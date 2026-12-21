@@ -31,7 +31,7 @@ provides=("horizon-launcher=${pkgver}")
 conflicts=('horizon-launcher')
 options=('!strip' '!debug')
 source=(
-  "horizon-launcher-${pkgver}-linux-x86_64.tar.gz::https://github.com/horizon-rust/horizon/releases/download/launcher@${pkgver}/horizon-launcher-linux-x86_64.tar.gz"
+  "horizon-launcher-${pkgver}-linux-x86_64.tar.gz::https://github.com/horizon-rust/horizon/releases/download/launcher@0.2.111/horizon-launcher-linux-x86_64.tar.gz"
   'horizon-launcher.sh'
   'horizon-launcher.desktop'
   'horizon.desktop'
@@ -41,14 +41,14 @@ source=(
   'OFL-Geist.txt'
 )
 sha256sums=(
-  'SKIP'
-  'SKIP'
-  'SKIP'
-  'SKIP'
-  'SKIP'
-  'SKIP'
-  'SKIP'
-  'SKIP'
+  '87d846b80a4817e68548234d7cc1944b88fbf1fa11c7243eb2fb5b998ed39b21'
+  '7f92a543eba884aa862eca36639790437f2d1bc41ae2d24b0556dd6aa2cc3287'
+  'fb11867fdefb560a12d0edd06555ded73c520e7e72cf6f3959a074a4a13d3c90'
+  '2eb5834d6d0b1189bef3f3f73139ca2fee7f5c837a4aaeb0df744005303b6a54'
+  '2a8c0871ae8a1fc4d3be47c8ce187ee5411d9553da241411ddd7e75c61373eb3'
+  'a491b0409de749041b92677686c180ce67a511896de999839ace73a6f9e7ccf0'
+  'b773f1017df675b4ef0958601bcb4b800805bfb3ef4d6ba8366ae95bd57fdf57'
+  'c683bfbcc7e087f5d37a54ef628f10387c451a83ddc459b151403a164ac46c90'
 )
 
 package() {
