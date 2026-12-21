@@ -98,6 +98,8 @@ jobs:
           python3 - <<'PY'
           import hashlib, os, re
           from pathlib import Path
+          pv = "$" + "{pkgver}"
+          pn = "$" + "{_pkgname}"
           p = Path("PKGBUILD")
           t = p.read_text(encoding="utf-8")
           t = re.sub(r"^pkgver=.*$", f"pkgver={os.environ['VERSION']}", t, count=1, flags=re.M)
@@ -112,7 +114,7 @@ jobs:
               "OFL-Geist.txt",
           ]
           sums = [os.environ["SHA"]] + [hashlib.sha256(Path(f).read_bytes()).hexdigest() for f in extras]
-          src_lines = [f'  "horizon-launcher-${{pkgver}}-linux-x86_64.tar.gz::{os.environ["URL"]}"'] + [f"  '{f}'" for f in extras]
+          src_lines = [f'  "horizon-launcher-{pv}-linux-x86_64.tar.gz::{os.environ["URL"]}"'] + [f"  '{f}'" for f in extras]
           t = re.sub(r"(?ms)^source=\(.*?^\)", "source=(\n" + "\n".join(src_lines) + "\n)", t, count=1)
           t = re.sub(r"(?ms)^sha256sums=\(.*?^\)", "sha256sums=(\n" + "\n".join(f"  '{s}'" for s in sums) + "\n)", t, count=1)
           p.write_text(t, encoding="utf-8")
