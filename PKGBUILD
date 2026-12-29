@@ -1,7 +1,7 @@
 # Maintainer: adttsonaisse <adttsonaisse@users.noreply.github.com>
 pkgname=horizon-launcher-bin
 epoch=1
-pkgver=0.2.149
+pkgver=0.2.151
 pkgrel=1
 pkgdesc='Horizon is Minecraft Java Edition rewritten in Rust'
 arch=('x86_64')
@@ -31,7 +31,7 @@ provides=("horizon-launcher=${pkgver}")
 conflicts=('horizon-launcher')
 options=('!strip' '!debug')
 source=(
-  "horizon-launcher-${pkgver}-linux-x86_64.tar.gz::https://github.com/horizon-rust/horizon/releases/download/launcher@0.2.149/horizon-launcher-linux-x86_64.tar.gz"
+  "horizon-launcher-${pkgver}-linux-x86_64.tar.gz::https://github.com/horizon-rust/horizon/releases/download/launcher@0.2.151/horizon-launcher-linux-x86_64.tar.gz"
   'horizon-launcher.sh'
   'horizon-launcher.desktop'
   'horizon.desktop'
@@ -41,7 +41,7 @@ source=(
   'OFL-Geist.txt'
 )
 sha256sums=(
-  'd7a11f9b71e0ee7261f1e034cdc040f9942b70e38014ef943213dbdffdb2b49b'
+  '6c37f931bb71ba521d3c4fcc97850f105c103bb736d3d01077f74e95b913895d'
   '7f92a543eba884aa862eca36639790437f2d1bc41ae2d24b0556dd6aa2cc3287'
   'fb11867fdefb560a12d0edd06555ded73c520e7e72cf6f3959a074a4a13d3c90'
   '2eb5834d6d0b1189bef3f3f73139ca2fee7f5c837a4aaeb0df744005303b6a54'
